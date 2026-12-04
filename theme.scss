@@ -152,3 +152,22 @@ a.avatar { text-decoration: none; }
 // ---------- Blog listing ----------
 .quarto-listing .listing-title, .quarto-post .listing-title { color: $auspice-brown; font-family: $headings-font-family; font-weight: 700; }
 .quarto-post .listing-title a, .quarto-post a { text-decoration: none; }
+
+// ---------- Blog post header ----------
+// Applies only to title blocks with author/date (i.e. blog posts)
+#title-block-header:has(.quarto-title-meta) {
+  border-bottom: 2px solid #F3D6BB;
+  padding-bottom: 1.2rem;
+  margin-bottom: 2rem;
+
+  .description {
+    font-style: italic;
+    color: #6b5148;
+    font-size: 1.05rem;
+    border-left: 3px solid $auspice-amber;
+    padding-left: .9rem;
+    margin-top: .8rem;
+  }
+  .quarto-title-meta-heading { color: $auspice-orange; font-size: .8rem; letter-spacing: .05em; }
+  .quarto-title-meta-contents { color: #6b5148; }
+}
