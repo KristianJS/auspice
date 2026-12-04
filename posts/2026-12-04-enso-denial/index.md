@@ -47,7 +47,7 @@ The monthly breakdown (@fig-nao a) adds an interesting detail. In November and D
 
 The circulation patterns tell the same story.
 
-![DJF 500 hPa geopotential height anomalies over the North Atlantic in (a) SEAS5 and (b) ENSO denial. Green contours show 850 hPa zonal wind anomalies drawn at +- 2 m/s.]*](z500_djf_natl.png){#fig-z500-natl fig-alt="Two maps of North Atlantic 500 hPa height anomalies. SEAS5 has high heights over Canada and Greenland and low heights across the mid-latitude Atlantic, a negative NAO pattern. The ENSO-denial run has a weak, broad positive anomaly with no dipole."}
+![DJF 500 hPa geopotential height anomalies over the North Atlantic in (a) SEAS5 and (b) ENSO denial. Green contours show 850 hPa zonal wind anomalies drawn at +- 2 m/s.](z500_djf_natl.png){#fig-z500-natl fig-alt="Two maps of North Atlantic 500 hPa height anomalies. SEAS5 has high heights over Canada and Greenland and low heights across the mid-latitude Atlantic, a negative NAO pattern. The ENSO-denial run has a weak, broad positive anomaly with no dipole."}
 
 SEAS5 has a clear negative-NAO pattern, with high heights over Greenland and Labrador and a band of low heights across the mid-latitude Atlantic towards Iberia (@fig-z500-natl a). The fact that the NAO index value is modest is clarified here: the northern lobe of the NAO dipole has a strong signal, but not the southern lobe. In the denial run the entire dipole is gone, leaving only a weak, fairly uniform positive anomaly (@fig-z500-natl b).
 
