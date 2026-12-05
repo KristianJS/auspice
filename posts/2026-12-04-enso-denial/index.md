@@ -53,7 +53,7 @@ SEAS5 has a clear negative-NAO pattern, with high heights over Greenland and Lab
 
 ![DJF 500 hPa geopotential height anomalies globally in (a) SEAS5 and (b) ENSO denial.](z500_djf_global.png){#fig-z500-global fig-alt="Two global maps of 500 hPa height anomalies. SEAS5 shows a deep Aleutian low, high heights over Canada, a low over the south-eastern US and raised heights throughout the tropics. The ENSO-denial run lacks these features and instead has a high over the North Pacific."}
 
-Zooming out (@fig-z500-global), SEAS5 shows the textbook El Niño response (see Figure 1 of [Strommen, 2026](https://doi.org/10.1029/2026GL124949). Heights are raised throughout the tropics, and there is a strong Pacific–North American (PNA) wave train: a deep Aleutian low, a ridge over Canada and a trough over the south-eastern US. The wave train carries on into the Atlantic, which is one route by which El Niño can push the NAO negative. In the denial run all of this disappears, and the North Pacific even has a ridge in place of the Aleutian low.
+Zooming out (@fig-z500-global), SEAS5 shows the textbook El Niño response (see Figure 1 of [Strommen, 2026](https://doi.org/10.1029/2026GL124949)). Heights are raised throughout the tropics, and there is a strong Pacific–North American (PNA) wave train: a deep Aleutian low, a ridge over Canada and a trough over the south-eastern US. The wave train carries on into the Atlantic, which is one route by which El Niño can push the NAO negative. In the denial run all of this disappears, and the North Pacific even has a ridge in place of the Aleutian low.
 
 ## Step 3: Surface temperature, globally and in Europe
 
@@ -74,7 +74,7 @@ For **Europe**, the picture follows the NAO result. El Niño makes southern Euro
 
 What this says is that the NAO signal **in SEAS5** is strongly driven by ENSO. 
 
-It does not say that this is the correct signal, or about how strong the real-world ENSO-NAO link is. In fact, [Strommen, 2026](https://doi.org/10.1029/2026GL124949) employed a very similar ENSO-Denial protocol over a 40-year hindcast period, and while this corroborates that the IFS likes to produce an NAO in response to ENSO, they also showed that this does not in general help with NAO forecast skill, and that the forecast often gets **worse** as a result, even during strong ENSO years. This suggests that SEAS5 likely exaggerates the ENSO-NAO teleconnection, and that in the real world there is no such robust teleconnection. A caveat is that we cannot rule out that ENSO may play a robust role in particular years, something we will explore further in AUSPICE.
+It does not say that this is the **correct** signal, i.e., it does not say that the real world will reproduce this NAO response. In fact, [Strommen, 2026](https://doi.org/10.1029/2026GL124949) employed a very similar ENSO-Denial protocol over a 40-year hindcast period. The conclusion was that knowledge of ENSO SSTs does not systematically help the NAO forecast, and the forecast can easily get **worse** when the information from ENSO is included, even during strong ENSO years. This suggests that SEAS5 likely exaggerates the ENSO-NAO teleconnection, and that in the real world there is no such robust teleconnection. A caveat is that we cannot rule out that ENSO may play an important role in particular years or under particular conditions, something we will explore further in AUSPICE.
 
 Why does this matter for AUSPICE more broadly? The signal-to-noise paradox is about forecast *signals* that are too weak relative to the noise in the model. Experiments like this one let us identify the source of a predicted signal directly, here the predicted NAO. Once a signal can be traced to a particular driver, we can check whether the model's response to that driver is realistic. In AUSPICE we are conducting many more such 'denial' experiments in order to understand where NAO skill comes from.
 
@@ -82,4 +82,4 @@ We'll find out in March how the real winter turned out. Watch this space.
 
 ## Acknowledgements
 
-The denial experiments were ran courtesy of an ECMWF Special Project. Data analysis for this blog was supported by Claude Opus (5.5).
+The denial experiments were ran courtesy of an ECMWF Special Project. Data analysis and writing for this blog was supported by Claude Opus (5.5).
