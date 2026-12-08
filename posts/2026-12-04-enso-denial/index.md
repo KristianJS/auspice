@@ -1,24 +1,35 @@
 ---
-title: "What would this winter look like without El Niño?"
-description: "We re-ran ECMWF's SEAS5 forecast for winter 2026/27 with the El Niño taken out of the ocean. Without it, the negative NAO signal in the forecast disappears and global mean temperatures are half a degree cooler."
+title: "What might this winter look like without El Niño?"
+description: "We re-ran ECMWF's SEAS5 forecast for winter 2026/27 with the El Niño signal removed from the tropical Pacific. Without it, the negative NAO signal in the forecast disappears and global mean temperatures are half a degree cooler."
 author: "Kristian Strommen"
 date: 2026-12-04
 categories: [research, seasonal forecasting, ENSO, NAO]
 ---
 
-This winter's seasonal forecasts are dominated by a very strong El Niño. ECMWF's SEAS5 forecast (based on the IFS model), from 1 November 2026 predicts Niño3.4 sea surface temperature (SST) anomalies of around +3.5 to +3.8 K through December–February. It also predicts a clearly negative winter North Atlantic Oscillation (NAO), which usually means a weaker, more southerly jet stream over the Atlantic.
 
-It is natural to assume that the El Niño is *causing* the negative NAO in the forecast. But many things affect a seasonal forecast at the same time, including North Atlantic SSTs, sea ice, the stratosphere and the initial state of the atmosphere. A forecast on its own cannot tell us which of these matter. So we ran an experiment: we repeated the forecast with the El Niño removed and looked at what changed.
+We are in the midst of a record-breaking El Niño, with temperatures in the tropical Pacific at [around +3.7 K above average](https://dashboard.theclimatebrink.com/#enso). This has resulted in several warnings being issued for the coming winter. Indeed, this winter's seasonal forecasts are dominated by El Niño. ECMWF's SEAS5 forecast (based on the IFS model), from 1 November 2026 predicts Niño3.4 sea surface temperature (SST) anomalies of around +3.5 to +3.8 K through December–February. It also predicts a clearly negative winter North Atlantic Oscillation (NAO), which usually means a weaker, more southerly jet stream over the Atlantic. Based on existing literature on the influence of ENSO on Europe, it is natural to assume that the El Niño is *causing* the negative NAO in the forecast ([Brönnimann, 2007](https://doi.org/10.1029/2006RG000199)).
+
+But what effect will El Niño really have on this winter, or the year 2027 more broadly? Due to global warming and natural internal variability, weather and climate are expected to change year-to-year even in the absence of ENSO events, so it is not straightforward to estimate the direct effect of the present El Niño absent anything else. Similarly, seasonal forecasts of the NAO can be affected by many things, including North Atlantic SSTs, sea ice, the stratosphere and the initial state of the atmosphere. How can we say whether or not the NAO forecast really comes from El Niño?
+
+Ideally we would answer this question by looking at an alternative world where the current El Niño never materialised but everything else stayed the same. By comparing this to our actual world we would be able to isolate the effect of El Niño. Unfortunately, this is not possible! But this strategy *can* be implemented in a forecast. That is, we can repeat the SEAS5 forecast with the El Niño removed and look at what changes.
 
 ## The experiment: "ENSO denial"
 
 The idea is simple. We take the operational SEAS5 forecast, initialised on 1 November 2026, and run it again with one change:
 
-- In the **tropical Pacific** (the magenta box in the figures below: 20S-20N, 230-80W), the ocean initial conditions (temperature, salinity and velocities) are replaced by their **climatology** at all levels of the ocean. This removes the El Niño anomaly from the ocean at the start of the forecast. 
+- In the **tropical Pacific** (the magenta box in the figures below: 20S-20N, 230-80W), the ocean initial conditions (temperature, salinity and velocities) are replaced by their **climatology** at all levels of the ocean. This removes the El Niño anomaly from the Pacific at the start of the forecast. 
 - **Everything else is the same as in SEAS5**: the atmospheric initial conditions, the ocean outside the box, sea ice and land.
 - The forecast is fully **coupled**. The ocean is free to evolve after the start, so the El Niño could in principle grow back. The ensemble size is 51, matching SEAS5.
 
 We then compare this "ENSO-denial" ensemble with the real SEAS5 forecast. The difference between the two shows the part of the forecast that is due to El Niño.
+
+There are two important caveats to this method. 
+
+1. While SEAS5 is a [skilful forecasting system](https://doi.org/10.5194/gmd-12-1087-2019), its forecast is bound to be imperfect, so this only gives an imperfect estimate of how El Niño is affecting the real world.
+2. This method only removes the main fingerprint of El Niño, namely the anomalies in the tropical Pacific. In reality, by November 1st El Niño has been going on for months already and exerted some influence on other ocean basins. We do not remove these influences, as they are hard to estimate precisely. Thus the experiment is in some sense only examining the **direct effect** of El Niño.
+
+In the following, we will informally refer to our experiment as having removed El Niño, but this should always be understood with the above caveats in mind.
+
 
 ## Step 1: Does the denial work?
 
@@ -34,7 +45,7 @@ The El Niño warming in SEAS5 is very large: the eastern and central equatorial 
 
 ## Step 2: What happens to the NAO?
 
-![Monthly ensemble-mean NAO index (a) and DJF-mean NAO index for each ENSO-denial member (b). Units are the standard deviation of the ENSO-denial members' DJF NAO. Shading in (a) shows *[TODO: e.g. 95% confidence interval on the ensemble mean]*.](nao.png){#fig-nao fig-alt="Left: monthly NAO index. SEAS5 and the ENSO-denial run are both negative in November and December. From January the denial run becomes positive while SEAS5 stays negative. Right: individual denial members spread around zero, with the SEAS5 mean at about -1."}
+![Monthly ensemble-mean NAO index (a) and DJF-mean NAO index for each ENSO-denial member (b). Units are the standard deviation of the ENSO-denial members' DJF NAO. Shading in (a) shows a 95% confidence interval on the ensemble mean.](nao.png){#fig-nao fig-alt="Left: monthly NAO index. SEAS5 and the ENSO-denial run are both negative in November and December. From January the denial run becomes positive while SEAS5 stays negative. Right: individual denial members spread around zero, with the SEAS5 mean at about -1."}
 
 This is the main result. For the winter-mean (DJF) NAO:
 
@@ -43,7 +54,7 @@ This is the main result. For the winter-mean (DJF) NAO:
 
 The difference of about one standard deviation is highly significant (p < 0.001). It is also robust to how the NAO is defined. A simple Azores-minus-Iceland Z500 index gives the same answer. In this model, the negative NAO in this winter's forecast is **essentially all due to El Niño**. Though we note that an NAO index of -1.1 is not an unusually low value, and far weaker than the anomaly of around -3 in the winter of 2009/10. Thus the extremely strong El Niño in the forecast has not triggered a comparably strong NAO.
 
-The monthly breakdown (@fig-nao a) adds an interesting detail. In November and December the two forecasts agree: both are negative, and the denial run is also clearly negative in December. So the early-winter negative NAO is *not* coming from El Niño, but from something else in the initial conditions, perhaps the local North Atlantic SSTs. The two runs separate only from January. The denial run then moves to a positive NAO, while SEAS5 stays negative and becomes more negative by February. This fits the idea in literature that the ENSO teleconnection to the North Atlantic builds up through the winter and is strongest in late winter ([Ineson & Scaife, 2009](https://doi.org/10.1038/ngeo381); [Jiménez-Esteve & Domeisen, 2018](https://doi.org/10.1175/JCLI-D-17-0716.1)).
+The monthly breakdown (@fig-nao a) adds an interesting detail. In November and December the two forecasts agree: both are negative, and the denial run is also clearly negative in December. So the early-winter negative NAO is *not* coming from El Niño, but from something else in the initial conditions, perhaps the local North Atlantic SSTs or atmospheric initial conditions ([Stockdale et al., 2015](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2014GL062681)). The two runs separate only from January. The denial run then moves to a positive NAO, while SEAS5 stays negative and becomes more negative by February. This fits the idea in literature that the ENSO teleconnection to the North Atlantic builds up through the winter and is strongest in late winter ([Ineson & Scaife, 2009](https://doi.org/10.1038/ngeo381); [Jiménez-Esteve & Domeisen, 2018](https://doi.org/10.1175/JCLI-D-17-0716.1)).
 
 The circulation patterns tell the same story.
 
@@ -72,9 +83,9 @@ For **Europe**, the picture follows the NAO result. El Niño makes southern Euro
 
 ## What this does and does not tell us
 
-What this says is that the NAO signal **in SEAS5** is strongly driven by ENSO. 
+The effect of El Niño on global surface temperatures is in line with what is expected in the real world ([Trenberth et al., 2002](https://doi.org/10.1029/2000JD000298)). However, the circulation response in the Euro-Atlantic sector is less clear. What our experiment says is that the NAO signal **in SEAS5** is strongly driven by ENSO. It does not say that this is the **correct** signal, i.e., it does not say that the real world will reproduce this NAO response. 
 
-It does not say that this is the **correct** signal, i.e., it does not say that the real world will reproduce this NAO response. In fact, [Strommen, 2026](https://doi.org/10.1029/2026GL124949) employed a similar ENSO-Denial protocol over a 40-year hindcast period, albeit using a prescribed-SST model and somewhat smaller denial domain. The conclusion was that knowledge of ENSO SSTs does not systematically help the NAO forecast, and the forecast can easily get **worse** when the information from ENSO is included, even during strong ENSO years. This suggests that SEAS5 likely exaggerates the ENSO-NAO teleconnection, and that in the real world there is no such robust teleconnection. A caveat is that we cannot rule out that ENSO may play an important role in particular years or under particular conditions, something we will explore further in AUSPICE.
+In fact, [Strommen, 2026](https://doi.org/10.1029/2026GL124949) employed a similar ENSO-Denial protocol over a 40-year hindcast period, albeit using a prescribed-SST model and somewhat smaller denial domain. The conclusion was that knowledge of ENSO SSTs does not systematically help the NAO forecast, and the forecast can easily get **worse** when the information from ENSO is included, even during strong ENSO years. This suggests that SEAS5 may exaggerate the ENSO-NAO teleconnection, and that in the real world there is no such robust teleconnection. In other words, even if a negative NAO emerges this winter, it will be far from clear that this is because of El Niño. We will be exploring this more as part of AUSPICE.
 
 Why does this matter for AUSPICE more broadly? The signal-to-noise paradox is about forecast *signals* that are too weak relative to the noise in the model. Experiments like this one let us identify the source of a predicted signal directly, here the predicted NAO. Once a signal can be traced to a particular driver, we can check whether the model's response to that driver is realistic. In AUSPICE we are conducting many more such 'denial' experiments in order to understand where NAO skill comes from.
 
