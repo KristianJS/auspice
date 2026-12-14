@@ -2,7 +2,7 @@
 title: "What might this winter look like without El Niño?"
 description: "We re-ran ECMWF's November forecast for winter 2026/27 with the El Niño signal removed from the tropical Pacific Ocean. Without it, the negative NAO signal in the forecast disappears and global mean temperatures are half a degree cooler."
 author: "Kristian Strommen"
-date: 2026-12-04
+date: 2026-12-14
 categories: [research, seasonal forecasting, ENSO, NAO]
 ---
 
