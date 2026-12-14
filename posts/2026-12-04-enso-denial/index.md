@@ -77,6 +77,7 @@ The difference map (@fig-t2m b) shows the familiar El Niño fingerprints:
 - very strong warming over the eastern tropical Pacific;
 - a warm Canada and Alaska, alongside a cool southern US, from the PNA pattern;
 - warmth over northern South America, southern Africa and Australia;
+- warmth over all of Africa, especially so in the north-west;
 - cooling over north-east Asia and the far North Pacific.
 
 For **Europe**, the picture follows the NAO result. El Niño makes southern Europe, Iberia and North Africa noticeably warmer in this forecast's ensemble mean. For southern Europe, SEAS5 predicts about +1.5 K against about +0.5 K without El Niño. Northern Europe is essentially unchanged, and the difference over the UK is small and not significant. In other words, the parts of the European temperature forecast most affected by El Niño are in the south, linked to the southward-shifted jet. The UK and northern Europe are warm in both forecasts.
